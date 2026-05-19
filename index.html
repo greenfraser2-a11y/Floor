@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petal Picker Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="hud">
+            <div class="score-display">
+                <h2>Petals Collected: <span id="score">0</span></h2>
+            </div>
+            <div class="instructions">
+                <p>Use <strong>Arrow Keys</strong> or <strong>WASD</strong> to move</p>
+                <p>Walk over petals to collect them!</p>
+            </div>
+        </div>
+
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+
+        <div class="game-info">
+            <p>Move your character around the garden and collect all the petals!</p>
+            <button id="resetBtn">Reset Game</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
